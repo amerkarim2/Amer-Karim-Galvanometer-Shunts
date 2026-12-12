@@ -103,5 +103,10 @@ function runReading(){
     document.getElementById('rout').innerHTML='<div class="big">القراءة = <span class="ltr">'+pct.toFixed(2)+'%</span> من التدريج الكامل</div>';
   }catch(e){fail('rout',e);}
 }
+
+// work the defaults out as soon as the page opens
+runAmmeter();
+runVoltmeter();
+runReading();
 </script>
 </html>
